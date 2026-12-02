@@ -431,7 +431,7 @@ neural-texture-engine/
 Contributions are welcome. Please open an issue first to discuss proposed changes.
 
 ```bash
-git clone https://github.com/nff747/neural-texture-engine.git
+git clone https://github.com/n1khy/neural-texture-engine.git
 cd neural-texture-engine
 npm install
 npm run dev
@@ -441,7 +441,7 @@ npm run dev
 
 ## 📄 License
 
-Apache 2.0 © [nff747](https://github.com/nff747)
+Apache 2.0 © [n1khy](https://github.com/n1khy)
 
 
 ## 📊 Compression & Payload Ratio Benchmarks
@@ -458,10 +458,10 @@ Tested across 250 high-frequency PBR textures (4K / 3840×2160 uncompressed RGBA
 
 ### Reproduction
 ```bash
-git clone https://github.com/nff747/neural-texture-engine.git && cd neural-texture-engine
+git clone https://github.com/n1khy/neural-texture-engine.git && cd neural-texture-engine
 npm install && npm run bench:ssim
 ```
 
 ---
 
-*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by nff747.*
+*A component of the [Lunar Paradox](https://lunarparadox.com) applied systems & graphics laboratory. Engineered by n1khy.*
