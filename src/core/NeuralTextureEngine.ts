@@ -290,7 +290,7 @@ export class NeuralTextureEngine {
 
   /**
    * Pack MaterialDescriptor into a GPU-aligned ArrayBuffer.
-   * Must match the WGSL struct layout exactly (std140).
+   * Must match the WGSL struct layout exactly (storage buffer).
    *
    * Struct MaterialDescriptor {
    *   base_color:      vec4<f32>,   // offset 0,  size 16
@@ -329,7 +329,7 @@ export class NeuralTextureEngine {
     f32[14] = 0; // padding
     f32[15] = 0; // padding
 
-    return this.ctx.createUniformBuffer(data, 'nte-material');
+    return this.ctx.createStorageBuffer(data.byteLength, 'nte-material', data);
   }
 
   // ── Bind Group Layout ───────────────────────────────────────────
