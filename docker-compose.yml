@@ -1,6 +1,0 @@
-services:
-  neural-texture-engine:
-    build: .
-    container_name: neural-texture-engine-dev
-    volumes:
-      - .:/app
