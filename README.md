@@ -4,6 +4,8 @@
 
 # neural-texture-engine
 
+> **No install?** Drop any flat photo into **[3D Materials](https://products.lunarparadox.com/pbr-synth)** to generate normal, height, roughness, and AO maps right in your browser (zero uploads).
+
 **TypeScript library for WebGPU procedural PBR texture generation, WGSL shaders, texture compression layouts, and quality metrics.**
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
